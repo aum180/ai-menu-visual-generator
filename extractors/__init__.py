@@ -1,0 +1,1 @@
+from .menu_vision import extract_menuimage_data
